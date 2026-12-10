@@ -9,27 +9,83 @@
 </head>
 <body>
     <div class="wrapper">
-        <div class="menu">
+        <div class="menu" id="menu">
             <!-- Aqui vai o seu menu -->
             <ul>
-                <li><a href="#">Link</a></li>
+                <li><a href="#início">Início</a></li>
+                <li><a href="#sobre">Sobre a cliníca</a></li>
+                <li><a href="#serviços">Nossos Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
             </ul>
         </div>
 
         <div class="main">
-            <div class="header">
-                Header
+            <div class="header" id="início">
+                <h1>Clinica Dermaplus</h1>
+                <img src="assets/headerecepcao.png" alt="imagem da clinícia e sua indentidade visual" width="100%" height="auto">
+                <p>Bem-vindo à nossa clínica onde cuidamos da sua pele com excelência.</p>
+                              
                 <!-- Aqui vai o seu header -->
             </div>
     
             <div class="content">
-                Content
-                <!-- Aqui vai o seu conteúdo -->
+                <h2 id="sobre">Quem Somos</h2>
+                <p>Somos a <b>DermaPlus</b>, uma clínica dermatológica especializada em estética feminina e beleza natural. Acreditamos que cada mulher possui uma beleza <i>única</i> e que os cuidados estéticos devem valorizar sua essência, respeitando sua individualidade e naturalidade.</p><br>
+                <p>Nossa missão é promover bem-estar, confiança e autoestima, realçando os melhores traços de cada paciente de forma harmoniosa e consciente.</p><br>
+                <p>Contamos com profissionais qualificados e certificados, comprometidos com a excelência no atendimento e com a constante atualização em técnicas, conhecimentos e tecnologias dermatológicas. Buscamos oferecer tratamentos modernos, seguros e personalizados, proporcionando uma experiência acolhedora e resultados que valorizam a beleza em sua forma mais autêntica.</p><br>
+                <img src="assets/sobre.png" alt="foto de mulher fazendo um tratamento estético" width="100%" height="auto">
+                <br>
+                <h2 id="serviços">Nossos Serviços</h2>
+                <img src="assets/servicos.png" alt="peça de demostração que mostra as camadas da pele" width="100%" height="auto">
+                <p>Oferecemos uma ampla gama de serviços dermatológicos, incluindo tratamentos faciais, corporais e procedimentos estéticos avançados. Nossos serviços são projetados para atender às necessidades individuais de cada paciente, garantindo resultados eficazes e satisfatórios.Segue abaixo nossa tabela de serviços:</p><br>
+                <table border="1" cellpadding="10" cellspacing="0" style="width: 100%; border-collapse: collapse;">
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Descrição</th>
+                        <th>Preço</th>
+                    </tr>
+                    <tr>
+                        <td>Limpeza de Pele</td>
+                        <td>Tratamento facial para remover impurezas e revitalizar a pele.</td>
+                        <td>R$ 150,00</td>
+                    </tr>
+                    <tr>
+                        <td>Peeling Químico</td>
+                        <td>Procedimento que promove a renovação da pele, melhorando textura e aparência.</td>
+                        <td>R$ 250,00</td>
+                    </tr>
+                    <tr>
+                        <td>Preenchimento Facial</td>
+                        <td>Técnica para restaurar volume e suavizar linhas de expressão.</td>
+                        <td>R$ 500,00</td>
+                    </tr>
+                </table>            
             </div>
     
-            <div class="footer">
-                Footer
-                <!-- Aqui vai o seu rodapé -->
+
+            <div class="footer" id="contato">
+                <h2>Contatos</h2>
+                <img src="assets/footer.png" alt=" logo simbolizando uma mulher com a pele bem cuidada" width="100%" height="auto" >
+                <p>Telefone: (11) 1234-5678</p>
+                <p>Email: contato@dermaplus.com</p>
+                <p>Endereço: Rua Exemplo, 123 - Vitoria/ES</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.1234567890123!2d-46.633308!3d-23.550520!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8b8b8b8b8%3A0x123456789abcdef0!2sRua%20Exemplo%2C%20123%20-%20Vitoria%2FES!5e0!3m2!1spt-BR!2sbr!4v1612345678901" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                <a href="/siteagendamento.html" target="_blank">Acesso o site de agendamento</a>
+                <h3>Envie uma mensagem</h3>
+                <p>Preencha o formulário abaixo para entrar em contato conosco. Responderemos o mais breve possível.</p>
+                <form action="/" method="POST">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" required></textarea>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpar</button>
+                </form>
+                <a href="#menu">Voltar ao topo</a>
             </div>
         </div>
     </div>
